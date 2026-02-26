@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>100 se Support</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: aliceblue;
+      justify-content: center;
+      text-align: center;
+    }
+
+    /* header */
+    #header {
+      animation: slide 3s forwards ease-in-out;
+    }
+
+    /* working on cards */
+    .Parent-card {
+      display: grid;
+      grid-template-columns: auto auto auto auto;
+      row-gap: 10px;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .flip-card {
+      width: 170px;
+      height: 190px;
+      perspective: 1000px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      justify-content: center;
+      align-items: center;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+      box-shadow: 3px 5px 10px #d3dbe3;
+      border-radius: 15px;
+    }
+
+    .flip-card:hover .flip-card-inner {
+      transform: scale(1.1) rotateY(180deg);
+      cursor: pointer;
+    }
+
+    .flip-card-front,
+    .flip-card-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      border-radius: 15px;
+      box-shadow: 3px 5px 10px #d3dbe3;
+      padding-top: 25px;
+
+    }
+
+    .flip-card-front {
+      background-color: #eaf1f7;
+      color: black;
+    }
+
+    .flip-card-back {
+      background-color: #eaf1f7;
+      color: black;
+      transform: rotateY(180deg);
+      font-size: 25px;
+      font-weight: bolder;
+    }
+
+    /* working on footer */
+    .split-text {
+      display: inline-flex;
+      font-size: 30px;
+      font-weight: bolder;
+      margin-top: 40px;
+      overflow: hidden;
+      padding-top: 20px;
+    }
+
+    .text {
+      transform: translateX(0);
+      animation-duration: 2s;
+      animation-timing-function: ease-out;
+      animation-fill-mode: forwards;
+    }
+
+    .text.left {
+      transform: translateX(-200%);
+      animation-name: slide-left;
+    }
+
+    .text.right {
+      transform: translateX(200%);
+      animation-name: slide-right;
+    }
+
+    /* header animation */
+    @keyframes slide {
+      0% {
+        transform: translateX(-400px);
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    /* footer animation */
+
+    @keyframes slide-left {
+      0% {
+        transform: translateX(-300px);
+      }
+
+      100% {
+        transform: translateX(0);
+      }
+
+    }
+
+    @keyframes slide-right {
+      0% {
+        transform: translateX(300px);
+      }
+
+      100% {
+        transform: translateX(0);
+      }
+    }
+    @media (max-width: 768px) {
+      .Parent-card {
+      display: grid;
+      grid-template-columns: auto auto auto;
+      row-gap: 10px;
+      gap: 50px;
+    }
+ 
+    }
+    @media (max-width: 768px) {
+      .Parent-card {
+      display: grid;
+      grid-template-columns: auto auto;
+      row-gap: 10px;
+      gap: 50px;
+    }
+ 
+    }
+    @media (max-width: 578px) {
+      .Parent-card {
+      display: grid;
+      grid-template-columns: auto;
+      row-gap: 10px;
+      gap: 50px;}
+
+      .split-text {
+      font-size: large;
+
+    }
+
+    }
+ 
+    @media (max-width: 400px) {
+      .Parent-card {
+      display: grid;
+      grid-template-columns: auto;
+      row-gap: 10px;
+      gap: 50px;
+    }
+ #header{
+  font-size: large;
+ }
+
+ .split-text {
+      font-size: large;
+
+    }
+    }
+
+  </style>
+</head>
+
+<body>
+  <!-- heading -->
+  <h1 id="header">100 se Support is a small organisation helping people with:</h1>
+
+  <!-- cards -->
+
+  <div class="Parent-card">
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="/Image/house.png" alt="Avatar" width="150px">
+        </div>
+        <div class="flip-card-back">
+          <h3>Building Houses</h3>
+        </div>
+      </div>
+    </div>
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="/Image/cloth.png" alt="Avatar" width="150px">
+        </div>
+        <div class="flip-card-back">
+          <h3>Distributing Clothes</h3>
+        </div>
+      </div>
+    </div>
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="/Image/food.png" alt="Avatar" width="150px">
+        </div>
+        <div class="flip-card-back">
+          <h3>Providing Food & Medicines </h3>
+        </div>
+      </div>
+    </div>
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="/Image/debt.png" alt="Avatar" width="150px">
+        </div>
+        <div class="flip-card-back">
+          <h3>Paying Debts</h3>
+        </div>
+      </div>
+    </div>
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="/Image/small-removebg-preview.png" alt="Avatar" width="170px">
+        </div>
+        <div class="flip-card-back">
+          <h3>Start Small Business</h3>
+        </div>
+      </div>
+    </div>
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="/Image/girl.png" alt="Avatar" width="150px">
+        </div>
+        <div class="flip-card-back">
+          <h3>Marriage of Girls</h3>
+        </div>
+      </div>
+    </div>
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="/Image/waterpump.png" alt="Avatar" width="150px">
+        </div>
+        <div class="flip-card-back">
+          <h3>Installing waterpumps</h3>
+        </div>
+      </div>
+    </div>
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="/Image/supportlogo.png" alt="Avatar" width="150px">
+        </div>
+        <div class="flip-card-back">
+          <h3>Your 100 rupees Matters</h3>
+        </div>
+      </div>
+    </div>
+  </diV>
+  <!-- Footer text -->
+  <div class="split-text">
+    <span class="text left">Donate Your</span>
+    <pre> </pre>
+    <span class="text right"> Charity to Us !</span>
+
+  </div>
+
+
+
+</body>
+
+</html>
